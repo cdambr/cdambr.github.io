@@ -1,4 +1,5 @@
 User-agent: *
+Disallow: /cv/
 Allow: /
 
 Sitemap: https://chiarapiadambrosio.com/sitemap.xml
